@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>유연근무 · 재택근무 신청서 | 한결테크</title><meta name="form-code" content="HG-HR-03"><style>
+*{box-sizing:border-box}
+body{margin:0;background:#eef1f5;font-family:"Pretendard","Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;color:#222;font-size:14px}
+.page{width:210mm;min-height:297mm;margin:24px auto;background:#fff;padding:18mm 16mm;box-shadow:0 2px 12px rgba(0,0,0,.08)}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.meta{font-size:12px;color:#666;line-height:1.7}
+.meta b{color:#1f3a5f}
+.tag{display:inline-block;font-size:11px;font-weight:700;color:#b33;border:1px solid #b33;padding:1px 6px;border-radius:3px;margin-bottom:4px}
+h1{font-size:26px;letter-spacing:6px;text-align:center;margin:18px 0 22px;color:#111}
+table{border-collapse:collapse;width:100%}
+.appr{width:auto}
+.appr th,.appr td{border:1px solid #8a9bb3;text-align:center;font-size:12px}
+.appr th.v{writing-mode:vertical-rl;width:26px;background:#e8eef6;letter-spacing:4px}
+.appr th{background:#f3f6fa;width:68px;padding:3px}
+.appr td{height:56px}
+h2{font-size:14px;color:#1f3a5f;margin:18px 0 6px;padding-left:8px;border-left:4px solid #1f3a5f}
+.f th,.f td{border:1px solid #b7c4d6;padding:6px 8px;font-size:13px;vertical-align:middle}
+.f th{background:#e8eef6;font-weight:600;text-align:left;width:19%;white-space:nowrap}
+.f td.lab{background:#f6f8fb}
+.opts label{margin-right:14px;white-space:nowrap;display:inline-block;line-height:1.9}
+.grid th{background:#e8eef6;text-align:center;font-size:12px}
+.grid td{text-align:center}
+.grid tfoot td{background:#f6f8fb;font-weight:700}
+.rule{margin-top:18px;border:1px solid #c9d6e8;background:#f5f8fc;border-radius:6px;padding:10px 14px;font-size:12.5px;line-height:1.75}
+.rule b.t{display:block;color:#1f3a5f;margin-bottom:2px}
+.rule ul{margin:0;padding-left:18px}
+.rule .ref{color:#1f3a5f;font-weight:700}
+.pledge{margin:20px 0 4px;text-align:center;font-size:13.5px;line-height:2}
+.sig{text-align:right;margin-top:6px;font-size:13.5px}
+.sig input{width:140px;display:inline-block}
+.foot{margin-top:22px;border-top:1px solid #ddd;padding-top:6px;font-size:11px;color:#888;display:flex;justify-content:space-between}
+@media print{body{background:#fff}.page{margin:0;box-shadow:none;width:auto;min-height:auto;padding:12mm}input,textarea,select{border-bottom-color:#999}@page{size:A4;margin:8mm}}
+</style></head><body>
+<div class="page">
+<div class="top"><div class="meta"><span class="tag">사내한정</span><br><b>주식회사 한결테크</b><br>서식번호: HG-HR-03<br>문서번호: <span class="ph">{{문서번호}}</span><br>작성일: <span class="ph">{{작성일}}</span></div><table class="appr"><tr><th class="v" rowspan="2">결재</th><th>신청인</th><th>팀장</th><th>인사팀</th></tr><tr><td></td><td></td><td></td></tr></table></div>
+<h1>유연근무 · 재택근무 신청서</h1>
+<h2>신청인 정보</h2><table class="f"><tr><th>성명</th><td colspan="1"><span class="ph">{{성명}}</span></td><th>사번</th><td colspan="1"><span class="ph">{{사번}}</span></td></tr><tr><th>소속</th><td colspan="1"><span class="ph">{{소속}}</span></td><th>직급</th><td colspan="1"><span class="ph">{{직급}}</span> <span class="hint">(G1 / G2 / G3 / G4 / G5)</span></td></tr><tr><th>입사일</th><td colspan="1"><span class="ph">{{입사일}}</span></td><th>수습 여부</th><td colspan="1"><span class="ph">{{수습여부}}</span> <span class="hint">(수습 종료 / 수습 중)</span></td></tr></table><h2>신청 유형</h2><table class="f"><tr><th>유형</th><td colspan="3"><span class="ph">{{유형}}</span> <span class="hint">(시차출퇴근제 / 선택적 근로시간제 / 재택근무)</span></td></tr><tr><th>적용 시작일</th><td colspan="1"><span class="ph">{{적용시작일}}</span></td><th>적용 종료일</th><td colspan="1"><span class="ph">{{적용종료일}}</span></td></tr></table><h2>시차출퇴근제 (해당 시)</h2><table class="f"><tr><th>출근 시각</th><td colspan="1"><span class="ph">{{출근시각}}</span> <span class="hint">(07:00~10:00 중 30분 단위)</span></td><th>퇴근 시각</th><td colspan="1"><span class="ph">{{퇴근시각}}</span></td></tr></table><h2>재택근무 (해당 시)</h2><table class="f"><tr><th>재택 요일</th><td colspan="3"><span class="ph">{{재택요일}}</span> <span class="hint">(월 / 화 / 수 / 목 / 금 (복수 선택))</span></td></tr><tr><th>주당 일수</th><td colspan="1"><span class="ph">{{주당일수}}</span> <span class="hint">(일)</span></td><th>확대 적용 사유</th><td colspan="1"><span class="ph">{{확대적용사유}}</span> <span class="hint">(해당 없음 / 임신 중 / 만 8세 이하 자녀)</span></td></tr><tr><th>근무 장소</th><td colspan="3"><span class="ph">{{근무장소}}</span></td></tr><tr><th>보안 서약</th><td colspan="3"><span class="ph">{{보안서약}}</span> <span class="hint">(회사 지급 노트북·VPN만 사용 / 공용 와이파이 미사용 / 메신저 접속 유지 및 30분 내 응답 (복수 선택))</span></td></tr></table><h2>신청 사유</h2><table class="f"><tr><th>사유</th><td colspan="3"><span class="ph">{{사유}}</span></td></tr></table>
+<p class="pledge">위와 같이 유연근무(재택근무)를 신청하며, 관련 규정과 보안 수칙을 준수하겠습니다.</p>
+<div class="sig">신청인 <span class="ph">{{서명자}}</span> (서명)</div>
+<div class="foot"><span>HG-HR-03 · 한결테크 사내 규정집(2026. 7. 1. 개정) 기준</span><span>보존기간: 1년</span></div>
+</div></body></html>

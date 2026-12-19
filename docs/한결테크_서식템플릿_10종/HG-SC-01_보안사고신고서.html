@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>보안사고 신고 및 경위서 | 한결테크</title><meta name="form-code" content="HG-SC-01"><style>
+*{box-sizing:border-box}
+body{margin:0;background:#eef1f5;font-family:"Pretendard","Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;color:#222;font-size:14px}
+.page{width:210mm;min-height:297mm;margin:24px auto;background:#fff;padding:18mm 16mm;box-shadow:0 2px 12px rgba(0,0,0,.08)}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.meta{font-size:12px;color:#666;line-height:1.7}
+.meta b{color:#1f3a5f}
+.tag{display:inline-block;font-size:11px;font-weight:700;color:#b33;border:1px solid #b33;padding:1px 6px;border-radius:3px;margin-bottom:4px}
+h1{font-size:26px;letter-spacing:6px;text-align:center;margin:18px 0 22px;color:#111}
+table{border-collapse:collapse;width:100%}
+.appr{width:auto}
+.appr th,.appr td{border:1px solid #8a9bb3;text-align:center;font-size:12px}
+.appr th.v{writing-mode:vertical-rl;width:26px;background:#e8eef6;letter-spacing:4px}
+.appr th{background:#f3f6fa;width:68px;padding:3px}
+.appr td{height:56px}
+h2{font-size:14px;color:#1f3a5f;margin:18px 0 6px;padding-left:8px;border-left:4px solid #1f3a5f}
+.f th,.f td{border:1px solid #b7c4d6;padding:6px 8px;font-size:13px;vertical-align:middle}
+.f th{background:#e8eef6;font-weight:600;text-align:left;width:19%;white-space:nowrap}
+.f td.lab{background:#f6f8fb}
+.opts label{margin-right:14px;white-space:nowrap;display:inline-block;line-height:1.9}
+.grid th{background:#e8eef6;text-align:center;font-size:12px}
+.grid td{text-align:center}
+.grid tfoot td{background:#f6f8fb;font-weight:700}
+.rule{margin-top:18px;border:1px solid #c9d6e8;background:#f5f8fc;border-radius:6px;padding:10px 14px;font-size:12.5px;line-height:1.75}
+.rule b.t{display:block;color:#1f3a5f;margin-bottom:2px}
+.rule ul{margin:0;padding-left:18px}
+.rule .ref{color:#1f3a5f;font-weight:700}
+.pledge{margin:20px 0 4px;text-align:center;font-size:13.5px;line-height:2}
+.sig{text-align:right;margin-top:6px;font-size:13.5px}
+.sig input{width:140px;display:inline-block}
+.foot{margin-top:22px;border-top:1px solid #ddd;padding-top:6px;font-size:11px;color:#888;display:flex;justify-content:space-between}
+@media print{body{background:#fff}.page{margin:0;box-shadow:none;width:auto;min-height:auto;padding:12mm}input,textarea,select{border-bottom-color:#999}@page{size:A4;margin:8mm}}
+</style></head><body>
+<div class="page">
+<div class="top"><div class="meta"><span class="tag">사내한정</span><br><b>주식회사 한결테크</b><br>서식번호: HG-SC-01<br>문서번호: <span class="ph">{{문서번호}}</span><br>작성일: <span class="ph">{{작성일}}</span></div><table class="appr"><tr><th class="v" rowspan="2">결재</th><th>신고자</th><th>팀장</th><th>정보보안팀</th><th>CISO</th></tr><tr><td></td><td></td><td></td><td></td></tr></table></div>
+<h1>보안사고 신고 및 경위서</h1>
+<h2>신고자 정보</h2><table class="f"><tr><th>성명</th><td colspan="1"><span class="ph">{{성명}}</span></td><th>사번</th><td colspan="1"><span class="ph">{{사번}}</span></td></tr><tr><th>소속</th><td colspan="1"><span class="ph">{{소속}}</span></td><th>직급</th><td colspan="1"><span class="ph">{{직급}}</span> <span class="hint">(G1 / G2 / G3 / G4 / G5)</span></td></tr><tr><th>연락처</th><td colspan="1"><span class="ph">{{연락처}}</span></td><th>신분 구분</th><td colspan="1"><span class="ph">{{신분구분}}</span> <span class="hint">(임직원 / 파견 / 협력업체 / 인턴)</span></td></tr></table><h2>사고 개요</h2><table class="f"><tr><th>사고 유형</th><td colspan="3"><span class="ph">{{사고유형}}</span> <span class="hint">(기기 분실·도난 / 피싱·악성코드 / 정보 유출(의심) / 비인가 저장매체 / 비승인 AI 입력 / 기타)</span></td></tr><tr><th>발생 일시</th><td colspan="1"><span class="ph">{{발생일시}}</span></td><th>인지 일시</th><td colspan="1"><span class="ph">{{인지일시}}</span></td></tr><tr><th>유선 신고 일시</th><td colspan="1"><span class="ph">{{유선신고일시}}</span></td><th>신고 경과 시간</th><td colspan="1"><span class="ph">{{신고경과시간}}</span></td></tr><tr><th>관련 정보 등급</th><td colspan="3"><span class="ph">{{관련정보등급}}</span> <span class="hint">(극비 / 대외비 / 사내한정 / 공개 / 모름)</span></td></tr><tr><th>개인정보 포함</th><td colspan="1"><span class="ph">{{개인정보포함}}</span> <span class="hint">(포함 / 미포함 / 확인 중)</span></td><th>영향 범위</th><td colspan="1"><span class="ph">{{영향범위}}</span></td></tr></table><h2>사고 경위</h2><table class="f"><tr><th>경위(시간순)</th><td colspan="3"><span class="ph">{{경위}}</span></td></tr><tr><th>관련 기기·계정</th><td colspan="3"><span class="ph">{{관련기기계정}}</span></td></tr></table><h2>조치 사항</h2><table class="f"><tr><th>즉시 조치</th><td colspan="3"><span class="ph">{{즉시조치}}</span> <span class="hint">(비밀번호 변경 / 네트워크 차단 / 원격 잠금·초기화 / 경찰 신고 / 메일 삭제·차단 (복수 선택))</span></td></tr><tr><th>추가 조치·재발 방지</th><td colspan="3"><span class="ph">{{추가조치재발방지}}</span></td></tr></table><h2>정보보안팀 기재란</h2><table class="f"><tr><th>위반 수준</th><td colspan="1"><span class="ph">{{위반수준}}</span> <span class="hint">(경미 / 중대 / 심각 / 위반 아님)</span></td><th>자진 신고</th><td colspan="1"><span class="ph">{{자진신고}}</span> <span class="hint">(예 / 아니오)</span></td></tr><tr><th>검토 의견</th><td colspan="3"><span class="ph">{{검토의견}}</span></td></tr></table>
+<p class="pledge">위 내용은 사실과 다름없음을 확인합니다.</p>
+<div class="sig">신고자 <span class="ph">{{서명자}}</span> (서명)</div>
+<div class="foot"><span>HG-SC-01 · 한결테크 사내 규정집(2026. 7. 1. 개정) 기준</span><span>보존기간: 5년</span></div>
+</div></body></html>

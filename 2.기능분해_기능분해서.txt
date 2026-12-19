@@ -1,0 +1,23 @@
+requirements.md를 확인하고 사내 업무 Multi-Agent 시스템의 기능 분해표를 작성해줘.
+
+아직 코드를 구현하지 말고 요구사항을 실제 구현 가능한 기능 단위로 분해해서 문서만 작성해줘.
+
+시스템 구성은 다음과 같다.
+
+- Frontend: React + Vite 기반 Chat UI
+- Backend: FastAPI + Uvicorn
+- Orchestration: LangGraph Router 구조
+- LLM: OpenAI
+- Embedding: OpenAI Embedding
+- VectorDB: ChromaDB
+- Sub-Agent:
+  1. 사내규칙 RAG Agent
+  2. 보고서 작성 Agent
+  3. Gmail MCP Agent
+- Agent 결과는 Shared State를 통해 전달
+- 모든 작업 완료 후 Integration Agent가 결과 통합
+- 결과가 부족하면 Router가 필요한 작업을 다시 구성
+
+Agent끼리 직접 호출하지 않고 Router와 Shared State를 통해 연결되도록 정의해줘.
+각 Agent가 다른 Agent의 역할을 대신 수행하지 않도록 책임 범위를 명확하게 구분해줘.
+요구사항 정의서에 정의되지 않거나 확정되지 않은 사항에 대해서는 나한테 물어봐.

@@ -1,0 +1,17 @@
+# Exact SDK versions remain undecided; no runtime tests have been performed.
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+psycopg[binary]
+chromadb
+openai
+python-multipart
+pypdf
+playwright
+mcp>=1.12,<2
+email-validator
+google-auth[requests]
+google-auth-oauthlib
+holidays
+langgraph

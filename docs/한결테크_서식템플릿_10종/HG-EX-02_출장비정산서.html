@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>출장 결과 보고 및 여비 정산서 | 한결테크</title><meta name="form-code" content="HG-EX-02"><style>
+*{box-sizing:border-box}
+body{margin:0;background:#eef1f5;font-family:"Pretendard","Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;color:#222;font-size:14px}
+.page{width:210mm;min-height:297mm;margin:24px auto;background:#fff;padding:18mm 16mm;box-shadow:0 2px 12px rgba(0,0,0,.08)}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.meta{font-size:12px;color:#666;line-height:1.7}
+.meta b{color:#1f3a5f}
+.tag{display:inline-block;font-size:11px;font-weight:700;color:#b33;border:1px solid #b33;padding:1px 6px;border-radius:3px;margin-bottom:4px}
+h1{font-size:26px;letter-spacing:6px;text-align:center;margin:18px 0 22px;color:#111}
+table{border-collapse:collapse;width:100%}
+.appr{width:auto}
+.appr th,.appr td{border:1px solid #8a9bb3;text-align:center;font-size:12px}
+.appr th.v{writing-mode:vertical-rl;width:26px;background:#e8eef6;letter-spacing:4px}
+.appr th{background:#f3f6fa;width:68px;padding:3px}
+.appr td{height:56px}
+h2{font-size:14px;color:#1f3a5f;margin:18px 0 6px;padding-left:8px;border-left:4px solid #1f3a5f}
+.f th,.f td{border:1px solid #b7c4d6;padding:6px 8px;font-size:13px;vertical-align:middle}
+.f th{background:#e8eef6;font-weight:600;text-align:left;width:19%;white-space:nowrap}
+.f td.lab{background:#f6f8fb}
+.opts label{margin-right:14px;white-space:nowrap;display:inline-block;line-height:1.9}
+.grid th{background:#e8eef6;text-align:center;font-size:12px}
+.grid td{text-align:center}
+.grid tfoot td{background:#f6f8fb;font-weight:700}
+.rule{margin-top:18px;border:1px solid #c9d6e8;background:#f5f8fc;border-radius:6px;padding:10px 14px;font-size:12.5px;line-height:1.75}
+.rule b.t{display:block;color:#1f3a5f;margin-bottom:2px}
+.rule ul{margin:0;padding-left:18px}
+.rule .ref{color:#1f3a5f;font-weight:700}
+.pledge{margin:20px 0 4px;text-align:center;font-size:13.5px;line-height:2}
+.sig{text-align:right;margin-top:6px;font-size:13.5px}
+.sig input{width:140px;display:inline-block}
+.foot{margin-top:22px;border-top:1px solid #ddd;padding-top:6px;font-size:11px;color:#888;display:flex;justify-content:space-between}
+@media print{body{background:#fff}.page{margin:0;box-shadow:none;width:auto;min-height:auto;padding:12mm}input,textarea,select{border-bottom-color:#999}@page{size:A4;margin:8mm}}
+</style></head><body>
+<div class="page">
+<div class="top"><div class="meta"><span class="tag">사내한정</span><br><b>주식회사 한결테크</b><br>서식번호: HG-EX-02<br>문서번호: <span class="ph">{{문서번호}}</span><br>작성일: <span class="ph">{{작성일}}</span></div><table class="appr"><tr><th class="v" rowspan="2">결재</th><th>신청인</th><th>팀장</th><th>재무팀</th></tr><tr><td></td><td></td><td></td></tr></table></div>
+<h1>출장 결과 보고 및 여비 정산서</h1>
+<h2>신청인 정보</h2><table class="f"><tr><th>성명</th><td colspan="1"><span class="ph">{{성명}}</span></td><th>사번</th><td colspan="1"><span class="ph">{{사번}}</span></td></tr><tr><th>소속</th><td colspan="1"><span class="ph">{{소속}}</span></td><th>직급</th><td colspan="1"><span class="ph">{{직급}}</span> <span class="hint">(G1 / G2 / G3 / G4 / G5)</span></td></tr><tr><th>출장 신청 문서번호</th><td colspan="1"><span class="ph">{{출장신청문서번호}}</span></td><th>출장 구분</th><td colspan="1"><span class="ph">{{출장구분}}</span> <span class="hint">(시내 / 국내 / 해외)</span></td></tr></table><h2>출장 결과</h2><table class="f"><tr><th>출장지</th><td colspan="1"><span class="ph">{{출장지}}</span></td><th>실제 기간</th><td colspan="1"><span class="ph">{{실제기간}}</span></td></tr><tr><th>주요 성과</th><td colspan="3"><span class="ph">{{주요성과}}</span></td></tr></table><h2>여비 정산 내역</h2><table class="f grid"><thead><tr><th>일자</th><th>항목(교통/숙박/일비/식비/기타)</th><th>내용</th><th>규정 한도</th><th>실지출</th><th>청구액</th></tr></thead><tbody><tr><td><span class="ph">{{정산1_일자}}</span></td><td><span class="ph">{{정산1_항목}}</span></td><td><span class="ph">{{정산1_내용}}</span></td><td><span class="ph">{{정산1_규정한도}}</span></td><td><span class="ph">{{정산1_실지출}}</span></td><td><span class="ph">{{정산1_청구액}}</span></td></tr><tr><td><span class="ph">{{정산2_일자}}</span></td><td><span class="ph">{{정산2_항목}}</span></td><td><span class="ph">{{정산2_내용}}</span></td><td><span class="ph">{{정산2_규정한도}}</span></td><td><span class="ph">{{정산2_실지출}}</span></td><td><span class="ph">{{정산2_청구액}}</span></td></tr><tr><td><span class="ph">{{정산3_일자}}</span></td><td><span class="ph">{{정산3_항목}}</span></td><td><span class="ph">{{정산3_내용}}</span></td><td><span class="ph">{{정산3_규정한도}}</span></td><td><span class="ph">{{정산3_실지출}}</span></td><td><span class="ph">{{정산3_청구액}}</span></td></tr><tr><td><span class="ph">{{정산4_일자}}</span></td><td><span class="ph">{{정산4_항목}}</span></td><td><span class="ph">{{정산4_내용}}</span></td><td><span class="ph">{{정산4_규정한도}}</span></td><td><span class="ph">{{정산4_실지출}}</span></td><td><span class="ph">{{정산4_청구액}}</span></td></tr><tr><td><span class="ph">{{정산5_일자}}</span></td><td><span class="ph">{{정산5_항목}}</span></td><td><span class="ph">{{정산5_내용}}</span></td><td><span class="ph">{{정산5_규정한도}}</span></td><td><span class="ph">{{정산5_실지출}}</span></td><td><span class="ph">{{정산5_청구액}}</span></td></tr><tr><td><span class="ph">{{정산6_일자}}</span></td><td><span class="ph">{{정산6_항목}}</span></td><td><span class="ph">{{정산6_내용}}</span></td><td><span class="ph">{{정산6_규정한도}}</span></td><td><span class="ph">{{정산6_실지출}}</span></td><td><span class="ph">{{정산6_청구액}}</span></td></tr></tbody><tfoot><tr><td colspan="3">합계</td><td><span class="ph">{{정산합계_규정한도}}</span></td><td><span class="ph">{{정산합계_실지출}}</span></td><td><span class="ph">{{정산합계_청구액}}</span></td></tr></tfoot></table><h2>정산 요약</h2><table class="f"><tr><th>총 청구액</th><td colspan="1"><span class="ph">{{총청구액}}</span> <span class="hint">(원)</span></td><th>가지급금</th><td colspan="1"><span class="ph">{{가지급금}}</span> <span class="hint">(원)</span></td></tr><tr><th>차액(추가 지급 / 반납)</th><td colspan="1"><span class="ph">{{차액}}</span> <span class="hint">(원)</span></td><th>적용 환율(해외)</th><td colspan="1"><span class="ph">{{적용환율}}</span></td></tr><tr><th>한도 초과액(본인 부담)</th><td colspan="1"><span class="ph">{{한도초과액}}</span> <span class="hint">(원)</span></td><th>무숙박 일수</th><td colspan="1"><span class="ph">{{무숙박일수}}</span> <span class="hint">(박 × 3만 원)</span></td></tr></table><h2>첨부 증빙</h2><table class="f"><tr><th>첨부</th><td colspan="3"><span class="ph">{{첨부}}</span> <span class="hint">(교통 영수증 / 숙박 영수증 / 카드 매출전표 / 지출 사유서(증빙 불가 시) / 탑승권 (복수 선택))</span></td></tr></table>
+<p class="pledge">위와 같이 출장 결과를 보고하고 여비 정산을 청구합니다.</p>
+<div class="sig">신청인 <span class="ph">{{서명자}}</span> (서명)</div>
+<div class="foot"><span>HG-EX-02 · 한결테크 사내 규정집(2026. 7. 1. 개정) 기준</span><span>보존기간: 5년</span></div>
+</div></body></html>
